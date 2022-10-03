@@ -28,13 +28,34 @@
      #### Instance methods, initialized on initialization are:
 
       * ##### db (str):
-        The database defined with dbname.
+        The database defined with **dbname**.
 
       * ##### bases (Database object):
 
         Database class instance.
 
-      * ##### units_till_next
+      * ##### units_till_next (dict):
 
-        Defines count of time units, until next time unit is considered in pricing. See price_till_next_method.
+        Defines count of time units, until next time unit is considered in pricing. See **price_till_next** method.
+
+      * ##### time_mode (str):
+    
+        See time_mode above.
+
+      * ##### modes (dict):
+        Initializes mode functions, used in console mode as key-class method pairs. 
+        Available modes are:
+          * "register car"
+            Calls register_car method, see **register_car** for details.
+          * "show all"
+            Calls show_all method. See **show_all** for details.
+          * "database clear"
+            Calls base clear_method. See **base_clear** for details.
+          * "test"
+            Initializes Test class. See **Test** for details.
+
+        * ##### digitized_modes (list):
+          Enumerates modes instance method, gives ability to use mode methods by number instead of name.
+
+    If run as main, main function shall be called, which will run the console app. See **main ** method for details.
 
